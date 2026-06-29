@@ -1,0 +1,249 @@
+/* =========================================
+   LOKMAH PASTRY - OFFICIAL PREMIUM STYLE
+   ========================================= */
+
+
+
+
+:root {
+    --pink: #ff4d6d;
+    --dark-overlay: rgba(0, 0, 0, 0.75);
+    --white: #ffffff;
+    --bg-light: #fdf2f4;
+}
+
+* { 
+    margin: 0; 
+    padding: 0; 
+    box-sizing: border-box; 
+    font-family: 'Montserrat', sans-serif; 
+}
+
+body {
+    background-color: var(--white);
+    color: #333;
+    line-height: 1.6;
+}
+
+/* --- Navigation Bar --- */
+.navbar { 
+    background: var(--white); 
+    padding: 15px 5%; 
+    display: flex; 
+    justify-content: space-between; 
+    align-items: center; 
+    position: sticky; 
+    top: 0; 
+    z-index: 1000; 
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1); 
+}
+
+.navbar .logo { 
+    color: var(--pink); 
+    font-weight: 900; 
+    font-size: 1.8rem; 
+    text-decoration: none; 
+    letter-spacing: 2px; 
+    font-family: 'Playfair Display', serif; 
+}
+
+.nav-links a { 
+    text-decoration: none; 
+    color: #333; 
+    margin-left: 20px; 
+    font-weight: 700; 
+    font-size: 0.8rem; 
+    text-transform: uppercase; 
+    transition: 0.3s;
+}
+
+.nav-links a:hover { color: var(--pink); }
+
+/* --- Hero Section (Index Page) --- */
+.hero-index {
+    height: 100vh; 
+    display: flex; 
+    align-items: center; 
+    justify-content: center; 
+    text-align: center;
+    /* التعديل هنا: استعملنا sss.jpg من دوسي images */
+    background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), 
+                url('images/sss.jpg') center/cover no-repeat;
+}
+
+.hero-box { 
+    background: rgba(255,255,255,0.1); 
+    backdrop-filter: blur(15px); 
+    padding: 60px; 
+    border-radius: 40px; 
+    border: 1px solid rgba(255,255,255,0.2); 
+    max-width: 600px; 
+}
+
+.hero-box h1 { 
+    font-size: clamp(2.5rem, 8vw, 4rem); 
+    color: var(--white); 
+    margin-bottom: 20px; 
+    font-family: 'Playfair Display', serif; 
+}
+
+.btn-group { 
+    display: flex; 
+    gap: 20px; 
+    justify-content: center; 
+    margin-top: 30px; 
+}
+
+.btn { 
+    padding: 15px 35px; 
+    border-radius: 50px; 
+    text-decoration: none; 
+    font-weight: bold; 
+    transition: 0.3s ease; 
+    text-transform: uppercase; 
+    letter-spacing: 1px;
+    font-size: 0.85rem;
+}
+
+.btn-pink { background: var(--pink); color: var(--white); box-shadow: 0 10px 20px rgba(255, 77, 109, 0.3); }
+.btn-outline { border: 2px solid var(--white); color: var(--white); }
+.btn:hover { transform: translateY(-5px); filter: brightness(1.1); }
+
+/* --- Menu Pages Style (Jus, Sales, Crepes, Patisserie) --- */
+.menu-page {
+    /* التعديل هنا: تبديل خلفية المنيو لتكون متناسقة */
+    background: linear-gradient(var(--dark-overlay), var(--dark-overlay)), 
+                url('images/sss.jpg') center/cover fixed no-repeat;
+    min-height: 100vh;
+}
+
+.container { 
+    max-width: 1250px; 
+    margin: 0 auto; 
+    padding: 60px 20px; 
+}
+
+.section-title { 
+    text-align: center; 
+    color: var(--white); 
+    font-size: clamp(2rem, 5vw, 3rem); 
+    margin-bottom: 50px; 
+    font-family: 'Playfair Display', serif; 
+}
+
+/* --- Product Grid & Luxury Cards --- */
+.product-grid { 
+    display: grid; 
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); 
+    gap: 40px; 
+}
+
+.luxury-card { 
+    background: var(--white); 
+    border-radius: 30px; 
+    padding: 15px; 
+    text-align: center; 
+    color: #333; 
+    transition: 0.5s cubic-bezier(0.175, 0.885, 0.32, 1.275); 
+    box-shadow: 0 20px 40px rgba(0,0,0,0.3); 
+}
+
+.luxury-card:hover { transform: translateY(-10px) scale(1.02); }
+
+.image-wrapper { 
+    height: 280px; 
+    border-radius: 25px; 
+    overflow: hidden; 
+    margin-bottom: 20px; 
+}
+
+.image-wrapper img { width: 100%; height: 100%; object-fit: cover; }
+
+.card-title { 
+    font-size: 1.4rem; 
+    font-weight: 800; 
+    margin-bottom: 10px; 
+    font-family: 'Playfair Display', serif; 
+    color: #1a1a1a;
+}
+
+.price-tag { 
+    color: var(--pink); 
+    font-weight: 900; 
+    font-size: 1.5rem; 
+    border-top: 1px solid #f1f1f1; 
+    padding-top: 15px; 
+    margin-top: 10px; 
+    display: block; 
+}
+
+/* --- Contact Page Specific --- */
+.btn-retour {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    text-decoration: none;
+    color: var(--pink);
+    font-weight: bold;
+    margin-bottom: 20px;
+    transition: 0.3s;
+}
+
+.btn-retour:hover { transform: translateX(-5px); }
+
+.contact-card {
+    background: var(--white);
+    border-radius: 40px;
+    display: flex;
+    flex-wrap: wrap;
+    overflow: hidden;
+    box-shadow: 0 30px 60px rgba(0,0,0,0.1);
+    max-width: 1100px;
+    width: 100%;
+    margin: 0 auto;
+}
+
+.info-part { flex: 1; padding: 50px; min-width: 320px; }
+
+.contact-item {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+    align-items: center;
+}
+
+.contact-item i {
+    font-size: 1.5rem;
+    color: var(--pink);
+    background: #fff0f3;
+    padding: 15px;
+    border-radius: 15px;
+}
+
+.social-links-contact a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    text-decoration: none;
+    padding: 15px;
+    border-radius: 15px;
+    color: var(--white);
+    margin-bottom: 12px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.insta-btn { background: linear-gradient(45deg, #f09433, #e6683c, #dc2743, #cc2366, #bc1888); }
+.tiktok-btn { background: #000; }
+.social-links-contact a:hover { opacity: 0.8; transform: scale(1.02); }
+
+.map-part { flex: 1.2; min-height: 450px; background: #eee; }
+
+/* --- Responsive --- */
+@media (max-width: 768px) {
+    .btn-group { flex-direction: column; gap: 10px; }
+    .hero-box { padding: 30px 20px; }
+    .contact-card { flex-direction: column; }
+    .map-part { min-height: 300px; }
+}
